@@ -1,0 +1,6 @@
+{
+  "name": "Smart Home Telegram Simulator",
+  "description": "Interactive full-stack IoT dashboard and Telegram Bot simulator that models an ESP8266 smart home hub with relays, DHT sensors, and custom lamp variations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
